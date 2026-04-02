@@ -1,0 +1,32 @@
+=====================================================
+SISTEMA DE VIGILANCIA Y AUDITORÍA - DENTALMOVILR4
+=====================================================
+Registro histórico de seguridad de redes y dispositivos.
+-----------------------------------------------------
+
+--- AUDITORÍA & SPEED: 2026-04-01 22:22:35 ---
+IP: 192.168.1.100 | UPLOAD: 49.14 Mbps
+[!] ALERTA: Puerto 80 (HTTP) ABIERTO.
+----------------------------------------
+
+--- AUDITORÍA V6: 2026-04-01 22:42:20 ---
+IP: 192.168.1.100 | UPLOAD: 79.53 Mbps
+[!!!] ALERTA DE SEGURIDAD: HTTP (Abierto) detectado en el puerto 80
+[!!!] ALERTA DE SEGURIDAD: UPnP (Riesgo de Intrusión) detectado en el puerto 1900
+RIESGO: 2 PUNTOS DÉBILES
+----------------------------------------
+
+--- AUDITORÍA V6: 2026-04-01 22:55:23 ---
+IP: 192.168.1.100 | UPLOAD: 43.56 Mbps
+[!!!] ALERTA DE SEGURIDAD: HTTP (Abierto) detectado en el puerto 80
+[!!!] ALERTA DE SEGURIDAD: UPnP (Riesgo de Intrusión) detectado en el puerto 1900
+RIESGO: 2 PUNTOS DÉBILES
+----------------------------------------
+
+
+--- AUDITORÍA V6: 2026-04-01 23:22:33 ---
+IP: 192.168.1.100 | UPLOAD: 64.02 Mbps
+[!!!] ALERTA DE SEGURIDAD: HTTP (Abierto) detectado en el puerto 80
+[!!!] ALERTA DE SEGURIDAD: UPnP (Riesgo de Intrusión) detectado en el puerto 1900
+RIESGO: 2 PUNTOS DÉBILES
+----------------------------------------
